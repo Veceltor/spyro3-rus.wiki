@@ -17,4 +17,5 @@
 
 Новый вариант [логотипа Universal](https://github.com/Veceltor/spyro3-rus/raw/master/graphics/spyro3/uni_new.png) - обработка от aleksusklim   
 
-[Объявление Wanted](https://github.com/Veceltor/spyro3-rus/raw/master/graphics/spyro3/wanted.png)
+[Объявление Wanted](https://github.com/Veceltor/spyro3-rus/raw/master/graphics/spyro3/wanted.png)   
+[Переведённый вариант](https://github.com/Veceltor/spyro3-rus/raw/master/graphics/spyro3/wanted-ru.png) - MrModez
