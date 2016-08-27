@@ -1,4 +1,5 @@
-Spyro 1:----   
+Spyro 1:
+-----   
 ***   
 
 **Общая информация**   
@@ -27,7 +28,8 @@ steeldragon, [Скрипты для извлечения и вставки не�
 aleksusklim, [замена камеры японской версии игры](http://klimaleksus.narod.ru/Files/1/Japancam.rar)   
 
 ***
-Spyro 2:----
+Spyro 2:
+-----
 ***
 
 **Общая информация**   
@@ -49,7 +51,8 @@ MrModez, [табличка Insomniac](https://github.com/Veceltor/spyro3-rus/raw
 alteya, [переведённое лого Tondemo Tours](https://github.com/Veceltor/spyro3-rus/raw/master/graphics/spyro2/spyro2_j_logo-ru.png)   
 
 ***
-Spyro 3:----   
+Spyro 3:
+-----   
 ***
 
 **Общая информация**   
