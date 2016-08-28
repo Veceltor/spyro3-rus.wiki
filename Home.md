@@ -8,10 +8,10 @@ nihonjin, [архив наработок](http://nihonjinryuu.narod.ru/index/kir
 [Как пользоваться .py скриптами](https://raw.githubusercontent.com/Veceltor/spyro3-rus/master/docs/other/pyScripts.txt)   
 [Создание нового образа диска](https://github.com/Veceltor/spyro3-rus/wiki/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B0-%D0%B4%D0%B8%D1%81%D0%BA%D0%B0)   
 [Работа с WAD.WAD](https://github.com/Veceltor/spyro3-rus/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-WAD.WAD)   
-   ﻿ 
+      
 **Текст**   
 nihonjin, [Сборка названий уровней](http://www.spyro-realms.com/forum/48-11617-181304-16-1373043309)   
-ninohjin, [Перевод текста драконов](http://nihonjinryuu.narod.ru/dragon84.txt)   
+nihonjin, [Перевод текста драконов](http://nihonjinryuu.narod.ru/dragon84.txt)   
 ﻿   
 **Графика и звук**   
 [Оригинальная табличка Insomniac](http://nihonjinryuu.narod.ru/logo/moto.png)   
@@ -68,9 +68,10 @@ Spyro 3:
 [Пиратский вариант названий уровней и катсцен](http://www.spyro-realms.com/forum/48-11617-181231-16-1372956661)   
 [Итоговые переводы и подробные обсуждения](https://github.com/Veceltor/spyro3-rus/tree/master/levels/alteya/everything)   
 
-**Графика**   
+**Графика и звук**   
 [Список графики](https://github.com/Veceltor/spyro3-rus/wiki/Spyro-3---%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0)   
    
+**Программы**   
 (!)Необходим установленный [PascalABC](http://klimaleksus.narod2.ru/Files/PABCDistr.zip)   
 aleksusklim, [FontTable1V2](http://klimaleksus.narod.ru/Files/2/FontTable1V2.rar)   
 Описание: программа для редактирования игровой таблицы шрифта.   
