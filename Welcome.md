@@ -21,25 +21,20 @@
 
   * Основные действующие лица: <br>  http://nihonjinryuu.narod2.ru/Basis_characters.rar 
   * Второстепенные персонажи: <br> http://nihonjinryuu.narod2.ru/full_characters_voice.rar 
-  * ~~Это и многое другое можно видеть на странице проекта -<br> http://code.google.com/p/spyro3-rus/wiki/Characters~~
 
 ## Где можно посмотреть тексты и переводы для озвучки?
 
 Сразу стоит оговориться, что с _утверждёнными_ текстами сложная ситуация...
   
-  * ~~Сопоставление трек-текст: <br>
-http://code.google.com/p/spyro3-rus/wiki/Numeration~~ <br>
-_Возможный кандидат на замену Numeration - [балшой-балшой глоссарий](https://yadi.sk/d/LgNixuSWFyyrF) от alteya_. <br>
-_Вариант [google-таблицей](https://docs.google.com/spreadsheets/d/1jBY-L83lLYcjpBdSWiC8o-z8mO2ZkkFG9Ywd867wuqA/htmlview)_.
+  * Быстро посмотреть сопоставление трек(STR)-текст можно с помощью: <br>
+[Глоссария](https://yadi.sk/d/LgNixuSWFyyrF) от _alteya_. <br>
+Либо [google-таблицы](https://docs.google.com/spreadsheets/d/1jBY-L83lLYcjpBdSWiC8o-z8mO2ZkkFG9Ywd867wuqA/htmlview).
 
   * Все тексты (распределённые по уровням) с переводом: <br>
 https://www.dropbox.com/sh/5vc3lverrfdlmgv/AABS5g7j8UttkfMlvulyNhwsa?dl=0
   * Текст катсцен(без перевода): <br> http://Klimaleksus.narod2.ru/Files/Cutscenes.txt
 
 ## В каком виде выкладывать свои пробы?
-
-~~Некоторые рекомендации можно прочесть там:<br>
-http://code.google.com/p/spyro3-rus/wiki/UsingGoldWave~~
 
   # Желательным является формат <u>mp3</u> c битрейтом *не менее* <u>64кб/с. Моно</u>. Рекомендуем кодировать файлы через [LAME](http://Klimaleksus.narod2.ru/Files/LAME.rar). <br>
 <br>
@@ -58,8 +53,8 @@ http://code.google.com/p/spyro3-rus/wiki/UsingGoldWave~~
 >Недостаток – сложно заставить всех действовать именно так…</p>
 </p></details>
 
-
-<ul>К пробам нужно обязательно прилагать все номера треков STR (можно найти в текстах для озвучки). Чтобы:
+К пробам нужно обязательно прилагать все номера треков STR (можно найти в текстах для озвучки). Чтобы:
+<ul>
   <li>Сравнить с исходной озвучкой;</li>
   <li>Быстро найти английский текст;</li>
   <li>Просмотреть все имеющиеся у нас переводы текстов.</li>
@@ -73,7 +68,7 @@ http://code.google.com/p/spyro3-rus/wiki/UsingGoldWave~~
 
 ## А есть ли список имеющихся проб?
 
-~~Что? Зачем это вам?~~ Разумеется, есть периодически обновляющийся список от _aleksusklim_:
+Да, имеется список от _aleksusklim_:
 
 http://klimaleksus.narod2.ru/Files/SOUNDS/index.html
 
