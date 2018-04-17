@@ -26,6 +26,7 @@ steeldragon, [Скрипты для извлечения и вставки не�
 
 **Патчи**   
 aleksusklim, [замена камеры японской версии игры](http://klimaleksus.narod.ru/Files/1/Japancam.rar)   
+nihonjin, [демо-перевод v5 для яп. версии](http://nihonjinryuu.narod.ru/patch/demo_v5.rar)   
 
 ***
 Spyro 2:
